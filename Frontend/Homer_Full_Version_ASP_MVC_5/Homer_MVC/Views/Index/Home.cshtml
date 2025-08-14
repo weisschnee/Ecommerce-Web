@@ -1,0 +1,418 @@
+﻿@model Tuple<Homer_MVC.Models.ProductoModel.Obtener, List<Homer_MVC.Models.ImagenesProductoModel.Obtener>, Homer_MVC.Models.UserSesionModel, List<Homer_MVC.Models.CarritoModel.Obtener>>
+
+@{
+    Layout = "~/Views/Shared/_Layout_Estore.cshtml";
+    ViewBag.Title = "Home";
+    var producto = Model.Item1;
+    var imagenes = Model.Item2;
+    var userSesion = Model.Item3;
+    var carr = Model.Item4;
+
+
+}
+<div class="nav">
+    <div class="container-fluid">
+        <nav class="navbar navbar-expand-md bg-dark navbar-dark">
+            <a href="#" class="navbar-brand">MENU</a>
+            <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                <div class="navbar-nav mr-auto">
+                    <a href="index.html" class="nav-item nav-link active">Home</a>
+                </div>
+
+                @if (Model.Item3.idCliente == 0)
+                {
+                    <div class="navbar-nav ml-auto">
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">User Account</a>
+                            <div class="dropdown-menu">
+                                <a href="@Url.Action("Login", "Usuario")" class="dropdown-item">Iniciar Sesion</a>
+                                <a href="@Url.Action("Registrar", "Usuario")" class="dropdown-item">Registrarse</a>
+
+
+                            </div>
+                        </div>
+                    </div>
+                }
+                else
+                {
+
+                    <div class="navbar-nav ml-auto">
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">@Model.Item3.nombre @Model.Item3.apellidos</a>
+                            <div class="dropdown-menu">
+                                <a href="@Url.Action("CerrarSesion","Universal", new {idCliente = userSesion.idCliente})" class="dropdown-item">Cerrar Sesion</a>
+
+                            </div>
+                        </div>
+                    </div>
+                }
+
+
+            </div>
+        </nav>
+    </div>
+</div>
+
+
+
+
+<!-- Nav Bar End -->
+<!-- Bottom Bar Start -->
+<div class="bottom-bar">
+    <div class="container-fluid">
+        <div class="row align-items-center">
+            <div class="col-md-3">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="~/lib/Imagenes/alexa.jpg" alt="Logo">
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-6">
+
+            </div>
+            <div class="col-md-3">
+                <div class="user">
+                    @if (userSesion.validarSesion())
+                    {
+                        <a href="@Url.Action("Carrito", "Index", new { idCliente = userSesion.idCliente })" class="btn cart">
+                            <i class="fa fa-shopping-cart"></i>
+                            <span>(@carr.Count)</span>
+                        </a>
+                    }
+                    else
+                    {
+                        <a href="@Url.Action("Login", "Usuario")" class="btn cart">
+                            <i class="fa fa-shopping-cart"></i>
+                            <span>(0)</span>
+                        </a>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Bottom Bar End -->
+<!-- Main Slider Start -->
+<div class="header">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-3">
+                <div class="header-img">
+                    <div class="img-item">
+                        <img src="~/lib/Imagenes/Tienda2.jpg" />
+                        <a class="img-text" href="">
+                            <p>Figuras</p>
+                        </a>
+                    </div>
+                    <div class="img-item">
+                        <img src="~/lib/Imagenes/Tienda1.jpg" />
+                        <a class="img-text" href="">
+                            <p>Figuras</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="header-slider normal-slider">
+                    <div class="header-slider-item">
+                        <img src="~/lib/Imagenes/Tienda3.jpg" alt="Slider Image" style="display: block; margin: 0 auto; width: 500px; height: 400px; object-fit: fill;" />
+                    </div>
+                    <div class="header-slider-item">
+                        <img src="~/lib/Imagenes/Tienda4.jpg" alt="Slider Image" style="display: block; margin: 0 auto; width: 500px; height: 400px; object-fit: fill; " />
+                    </div>
+                    <div class="header-slider-item">
+                        <img src="~/lib/Imagenes/Tienda5.jpg" alt="Slider Image" style="display: block; margin: 0 auto; width: 500px; height: 400px; object-fit: fill; " />
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="header-img">
+                    <div class="img-item">
+                        <img src="~/lib/Imagenes/Tienda6.jpg" />
+                        <a class="img-text" href="">
+                            <p>Figuras</p>
+                        </a>
+                    </div>
+                    <div class="img-item">
+                        <img src="~/lib/Imagenes/Tienda7.jpg" />
+                        <a class="img-text" href="">
+                            <p>Figuras</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- Main Slider End -->
+<!-- Brand Start -->
+<div class="brand">
+    <div class="container-fluid">
+        <div class="brand-slider">
+            <div class="brand-item">
+                <img src="~/lib/Imagenes/Tienda8.jpg" alt="Tienda8" style="width: 200px; height: 125px; object-fit: fill " />
+            </div>
+            <div class="brand-item">
+                <img src="~/lib/Imagenes/Tienda9.jpg" alt="Tienda9" style=" width: 200px; height: 125px; object-fit: fill" />
+            </div>
+            <div class="brand-item">
+                <img src="~/lib/Imagenes/Tienda10.jpg" alt="Tienda10" style="width: 200px; height: 125px; object-fit: fill " />
+            </div>
+            <div class="brand-item">
+                <img src="~/lib/Imagenes/Tienda11.jpg" alt="Tienda11" style="width: 200px; height: 125px; object-fit: fill " />
+            </div>
+            <div class="brand-item">
+                <img src="~/lib/Imagenes/Tienda12.png" alt="Tienda12" style="width: 200px; height: 125px; object-fit: fill " />
+            </div>
+            <div class="brand-item">
+                <img src="~/lib/Imagenes/Tienda13.jpg" alt="Tienda13" style="width: 200px; height: 125px; object-fit: fill " />
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Brand End -->
+<!-- Category Start-->
+<div class="category">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-3">
+                <div class="category-item ch-400">
+                    <img src="~/lib/Imagenes/Tienda14.jpg" />
+                    <a class="category-name" href="">
+                        <p>maquillaje </p>
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="category-item ch-250">
+                    <img src="~/lib/Imagenes/Tienda15.jpg" />
+                    <a class="category-name" href="">
+                        <p>maquillaje </p>
+                    </a>
+                </div>
+                <div class="category-item ch-150">
+                    <img src="~/lib/Imagenes/Tienda16.jpg" />
+                    <a class="category-name" href="">
+                        <p>maquillaje </p>
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="category-item ch-150">
+                    <img src="~/lib/Imagenes/Tienda17.jpg" />
+                    <a class="category-name" href="">
+                        <p>maquillaje </p>
+                    </a>
+                </div>
+                <div class="category-item ch-250">
+                    <img src="~/lib/Imagenes/Tienda18.jpg" />
+                    <a class="category-name" href="">
+                        <p>maquillaje </p>
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="category-item ch-400">
+                    <img src="~/lib/Imagenes/Tienda19.jpg" />
+                    <a class="category-name" href="">
+                        <p>maquillaje </p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Category End-->
+<!-- Featured Product Start -->
+<div class="featured-product product">
+    <div class="container-fluid">
+        <div class="section-header">
+            <h1>Catalogo</h1>
+        </div>
+        <div class="row align-items-center product-slider product-slider-4">
+
+
+            @foreach (var prod in producto.listaObtenerModelo)
+            {
+                <div class="col-lg-3">
+                    <div class="product-item">
+                        <div class="product-title">
+                            <a href="@Url.Action("ProductoDeta", "Producto", new { idProducto = prod.IdProducto })">@prod.Nombre</a>
+                        </div>
+                        <div class="product-image">
+                            @if (imagenes != null && imagenes.Any())
+                            {
+                                // Buscar la primera imagen que coincida con el IdProducto del producto actual
+                                var imagenPr = imagenes.FirstOrDefault(i => i.IdProducto == prod.IdProducto);
+                                if (imagenPr != null)
+                                {
+
+                                    <a href="@Url.Action("ProductoDeta", "Producto", new { idProducto = prod.IdProducto })">
+                                        <img src="@imagenPr.ImagenUrl" alt="@imagenPr.ImagenNombre" style="height: 400px">
+                                    </a>
+
+                                }
+                            }
+
+                            @if (userSesion.validarSesion())
+                            {
+
+                                <div class="product-action">
+                                    <a href="@Url.Action("AgregarAlCarrito", "Universal", new { IdCliente = userSesion.idCliente, IdProducto = prod.IdProducto, Cantidad = 1 })"><i class="fa fa-cart-plus"></i></a>
+                                </div>
+
+                            }
+                            else
+                            {
+                                <div class="product-action">
+                                    <a href="@Url.Action("Login", "Usuario")"><i class="fa fa-cart-plus"></i></a>
+                                </div>
+                            }
+
+
+                        </div>
+                        <div class="product-price">
+                            <h3><span>$</span>@prod.PrecioDescuento</h3>
+                            <a class="btn" href="@Url.Action("ProductoDeta", "Producto", new { idProducto = prod.IdProducto })"><i class="fa fa-shopping-cart"></i>Comprar</a>
+                        </div>
+
+
+                    </div>
+                </div>
+            }
+
+
+        </div>
+    </div>
+</div>
+<!-- Featured Product End -->
+<!-- Recent Product Start -->
+<div class="recent-product product">
+    <div class="container-fluid">
+        <div class="section-header">
+            <h1>Figuras</h1>
+        </div>
+        <div class="row align-items-center product-slider product-slider-4">
+            @foreach (var prod in producto.listaObtenerModelo)
+            {
+
+
+
+                if (prod.CategoriaNombre == "Figuras")
+                {
+
+                    <div class="col-lg-3">
+                        <div class="product-item">
+                            <div class="product-title">
+                                <a href="@Url.Action("ProductoDeta", "Producto", new { idProducto = prod.IdProducto })">@prod.Nombre</a>
+                            </div>
+                            <div class="product-image">
+                                @if (imagenes != null && imagenes.Any())
+                                {
+                                    // Buscar la primera imagen que coincida con el IdProducto del producto actual
+                                    var imagenPr = imagenes.FirstOrDefault(i => i.IdProducto == prod.IdProducto);
+                                    if (imagenPr != null)
+                                    {
+
+                                        <a href="@Url.Action("ProductoDeta", "Producto", new { idProducto = prod.IdProducto })">
+                                            <img src="@imagenPr.ImagenUrl" alt="@imagenPr.ImagenNombre" style="height: 400px">
+                                        </a>
+
+                                    }
+                                }
+
+                                @if (userSesion.validarSesion())
+                                {
+
+                                    <div class="product-action">
+                                        <a href="@Url.Action("AgregarAlCarrito", "Universal", new { IdCliente = userSesion.idCliente, IdProducto = prod.IdProducto, Cantidad = 1 })"><i class="fa fa-cart-plus"></i></a>
+                                    </div>
+
+                                }
+                                else
+                                {
+                                    <div class="product-action">
+                                        <a href="@Url.Action("Login", "Usuario")"><i class="fa fa-cart-plus"></i></a>
+                                    </div>
+                                }
+
+
+                            </div>
+                            <div class="product-price">
+                                <h3><span>$</span>@prod.PrecioDescuento</h3>
+                                <a class="btn" href="@Url.Action("ProductoDeta", "Producto", new { idProducto = prod.IdProducto })"><i class="fa fa-shopping-cart"></i>Comprar</a>
+                            </div>
+
+
+                        </div>
+                    </div>
+                }
+
+
+            }
+        </div>
+    </div>
+</div>
+
+
+<!-- Recent Product End -->
+<!-- Footer Start -->
+<div class="footer">
+    <div class="container-fluid">
+        <div class="row">
+
+            <div class="col-lg-3"></div>
+            <div class="col-lg-3 col-md-6 ">
+                <div class="footer-widget">
+                    <h2>Contactenos</h2>
+                    <div class="Informacion de contacto">
+                        <p><i class="fa fa-map-marker"></i>Costado oeste del parque del agricultor</p>
+                        <p><i class="fa fa-envelope"></i>variedades.a-12@gmail.com</p>
+                        <p><i class="fa fa-phone"></i>2416-6000</p>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="col-lg-6 col-md-6">
+                <div class="footer-widget">
+                    <h2>Siguenos</h2>
+                    <div class="contact-info">
+                        <div class="social">
+                            <a href="https://www.facebook.com/Variedadesalexapurisc/" target="_blank" rel="noopener noreferrer">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Footer End -->
+<!-- Back to Top -->
+<a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+
+<!-- JavaScript Libraries -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+<script src="lib/easing/easing.min.js"></script>
+<script src="lib/slick/slick.min.js"></script>
+
+<!-- Template Javascript -->
+<script src="js/main.js"></script>
+
+
+

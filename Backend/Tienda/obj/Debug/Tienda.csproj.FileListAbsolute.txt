@@ -1,0 +1,49 @@
+C:\Users\sebas\OneDrive\Documentos\Visual Studio 2022\Tienda\bin\Debug\Tienda.dll.config
+C:\Users\sebas\OneDrive\Documentos\Visual Studio 2022\Tienda\bin\Debug\Tienda.dll
+C:\Users\sebas\OneDrive\Documentos\Visual Studio 2022\Tienda\bin\Debug\Tienda.pdb
+C:\Users\sebas\OneDrive\Documentos\Visual Studio 2022\Tienda\obj\Debug\Tienda.csproj.AssemblyReference.cache
+C:\Users\sebas\OneDrive\Documentos\Visual Studio 2022\Tienda\obj\Debug\Tienda.csproj.CoreCompileInputs.cache
+C:\Users\sebas\OneDrive\Documentos\Visual Studio 2022\Tienda\obj\Debug\Tienda.dll
+C:\Users\sebas\OneDrive\Documentos\Visual Studio 2022\Tienda\obj\Debug\Tienda.pdb
+C:\Users\gacor\Desktop\plantillas\Backend\Tienda\obj\Debug\Tienda.csproj.AssemblyReference.cache
+C:\Users\gacor\Desktop\plantillas\Backend\Tienda\obj\Debug\Tienda.csproj.CoreCompileInputs.cache
+C:\Users\gacor\Desktop\plantillas\Backend\Tienda\bin\Debug\Tienda.dll.config
+C:\Users\gacor\Desktop\plantillas\Backend\Tienda\bin\Debug\Tienda.dll
+C:\Users\gacor\Desktop\plantillas\Backend\Tienda\bin\Debug\Tienda.pdb
+C:\Users\gacor\Desktop\plantillas\Backend\Tienda\obj\Debug\Tienda.dll
+C:\Users\gacor\Desktop\plantillas\Backend\Tienda\obj\Debug\Tienda.pdb
+C:\Users\sebas\Downloads\plantillas\plantillas\Backend\Tienda\bin\Debug\Tienda.dll.config
+C:\Users\sebas\Downloads\plantillas\plantillas\Backend\Tienda\bin\Debug\Tienda.dll
+C:\Users\sebas\Downloads\plantillas\plantillas\Backend\Tienda\bin\Debug\Tienda.pdb
+C:\Users\sebas\Downloads\plantillas\plantillas\Backend\Tienda\obj\Debug\Tienda.csproj.AssemblyReference.cache
+C:\Users\sebas\Downloads\plantillas\plantillas\Backend\Tienda\obj\Debug\Tienda.csproj.CoreCompileInputs.cache
+C:\Users\sebas\Downloads\plantillas\plantillas\Backend\Tienda\obj\Debug\Tienda.dll
+C:\Users\sebas\Downloads\plantillas\plantillas\Backend\Tienda\obj\Debug\Tienda.pdb
+C:\Users\sebas\Downloads\plantillasDiosPagano\plantillasGraciasDios\plantillas\plantillas\Backend\Tienda\bin\Debug\Tienda.dll.config
+C:\Users\sebas\Downloads\plantillasDiosPagano\plantillasGraciasDios\plantillas\plantillas\Backend\Tienda\bin\Debug\Tienda.dll
+C:\Users\sebas\Downloads\plantillasDiosPagano\plantillasGraciasDios\plantillas\plantillas\Backend\Tienda\bin\Debug\Tienda.pdb
+C:\Users\sebas\Downloads\plantillasDiosPagano\plantillasGraciasDios\plantillas\plantillas\Backend\Tienda\obj\Debug\Tienda.csproj.AssemblyReference.cache
+C:\Users\sebas\Downloads\plantillasDiosPagano\plantillasGraciasDios\plantillas\plantillas\Backend\Tienda\obj\Debug\Tienda.csproj.CoreCompileInputs.cache
+C:\Users\sebas\Downloads\plantillasDiosPagano\plantillasGraciasDios\plantillas\plantillas\Backend\Tienda\obj\Debug\Tienda.dll
+C:\Users\sebas\Downloads\plantillasDiosPagano\plantillasGraciasDios\plantillas\plantillas\Backend\Tienda\obj\Debug\Tienda.pdb
+C:\Users\gacor\Desktop\plantillasDiosPagano\plantillas\Backend\Tienda\bin\Debug\Tienda.dll.config
+C:\Users\gacor\Desktop\plantillasDiosPagano\plantillas\Backend\Tienda\bin\Debug\Tienda.dll
+C:\Users\gacor\Desktop\plantillasDiosPagano\plantillas\Backend\Tienda\bin\Debug\Tienda.pdb
+C:\Users\gacor\Desktop\plantillasDiosPagano\plantillas\Backend\Tienda\obj\Debug\Tienda.csproj.AssemblyReference.cache
+C:\Users\gacor\Desktop\plantillasDiosPagano\plantillas\Backend\Tienda\obj\Debug\Tienda.csproj.CoreCompileInputs.cache
+C:\Users\gacor\Desktop\plantillasDiosPagano\plantillas\Backend\Tienda\obj\Debug\Tienda.dll
+C:\Users\gacor\Desktop\plantillasDiosPagano\plantillas\Backend\Tienda\obj\Debug\Tienda.pdb
+C:\Users\gacor\Desktop\plantillasDiosCaido\plantillas\Backend\Tienda\bin\Debug\Tienda.dll.config
+C:\Users\gacor\Desktop\plantillasDiosCaido\plantillas\Backend\Tienda\bin\Debug\Tienda.dll
+C:\Users\gacor\Desktop\plantillasDiosCaido\plantillas\Backend\Tienda\bin\Debug\Tienda.pdb
+C:\Users\gacor\Desktop\plantillasDiosCaido\plantillas\Backend\Tienda\obj\Debug\Tienda.csproj.AssemblyReference.cache
+C:\Users\gacor\Desktop\plantillasDiosCaido\plantillas\Backend\Tienda\obj\Debug\Tienda.csproj.CoreCompileInputs.cache
+C:\Users\gacor\Desktop\plantillasDiosCaido\plantillas\Backend\Tienda\obj\Debug\Tienda.dll
+C:\Users\gacor\Desktop\plantillasDiosCaido\plantillas\Backend\Tienda\obj\Debug\Tienda.pdb
+C:\Users\gacor\Desktop\plantillasDiosBendecido69\plantillas\Backend\Tienda\bin\Debug\Tienda.dll.config
+C:\Users\gacor\Desktop\plantillasDiosBendecido69\plantillas\Backend\Tienda\bin\Debug\Tienda.dll
+C:\Users\gacor\Desktop\plantillasDiosBendecido69\plantillas\Backend\Tienda\bin\Debug\Tienda.pdb
+C:\Users\gacor\Desktop\plantillasDiosBendecido69\plantillas\Backend\Tienda\obj\Debug\Tienda.csproj.AssemblyReference.cache
+C:\Users\gacor\Desktop\plantillasDiosBendecido69\plantillas\Backend\Tienda\obj\Debug\Tienda.csproj.CoreCompileInputs.cache
+C:\Users\gacor\Desktop\plantillasDiosBendecido69\plantillas\Backend\Tienda\obj\Debug\Tienda.dll
+C:\Users\gacor\Desktop\plantillasDiosBendecido69\plantillas\Backend\Tienda\obj\Debug\Tienda.pdb

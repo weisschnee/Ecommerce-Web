@@ -1,0 +1,13 @@
+﻿using Homer_MVC.Entidades.Entities.Obtener;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+
+namespace Homer_MVC.Entidades
+{
+    public class ResObtenerCliente : ResBase
+    {
+        public List<ObtenerCliente> MiListaObtenerCliente = new List<ObtenerCliente>();
+    }
+}

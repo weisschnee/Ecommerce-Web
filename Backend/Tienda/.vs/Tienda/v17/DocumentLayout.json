@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC25E8C6-C947-45D4-9990-33216037CBC9}|Tienda.csproj|c:\\users\\gacor\\onedrive\\documentos gabo\\progra 4\\plantillasdivinidad\\plantillasdivinidad\\plantillas\\backend\\tienda\\logica\\logcarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC25E8C6-C947-45D4-9990-33216037CBC9}|Tienda.csproj|solutionrelative:logica\\logcarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC25E8C6-C947-45D4-9990-33216037CBC9}|Tienda.csproj|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\modelos\\request\\ingresar\\reqingresarcarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC25E8C6-C947-45D4-9990-33216037CBC9}|Tienda.csproj|solutionrelative:modelos\\request\\ingresar\\reqingresarcarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC25E8C6-C947-45D4-9990-33216037CBC9}|Tienda.csproj|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\modelos\\entidades\\obtener\\obtenercarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC25E8C6-C947-45D4-9990-33216037CBC9}|Tienda.csproj|solutionrelative:modelos\\entidades\\obtener\\obtenercarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\Backend\\APITienda\\Controllers\\CarritoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1088,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReqIngresarCarrito.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Modelos\\Request\\Ingresar\\ReqIngresarCarrito.cs",
+              "RelativeDocumentMoniker": "Modelos\\Request\\Ingresar\\ReqIngresarCarrito.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Modelos\\Request\\Ingresar\\ReqIngresarCarrito.cs",
+              "RelativeToolTip": "Modelos\\Request\\Ingresar\\ReqIngresarCarrito.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAsAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T08:10:39.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CarritoController.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\Backend\\APITienda\\Controllers\\CarritoController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\Desktop\\plantillasDiosBendecido69\\plantillas\\Backend\\APITienda\\Controllers\\CarritoController.cs",
+              "ToolTip": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\Backend\\APITienda\\Controllers\\CarritoController.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\Desktop\\plantillasDiosBendecido69\\plantillas\\Backend\\APITienda\\Controllers\\CarritoController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T08:04:38.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LogCarrito.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogCarrito.cs",
+              "RelativeDocumentMoniker": "Logica\\LogCarrito.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogCarrito.cs",
+              "RelativeToolTip": "Logica\\LogCarrito.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T07:53:48.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ObtenerCarrito.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Modelos\\Entidades\\Obtener\\ObtenerCarrito.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entidades\\Obtener\\ObtenerCarrito.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Modelos\\Entidades\\Obtener\\ObtenerCarrito.cs",
+              "RelativeToolTip": "Modelos\\Entidades\\Obtener\\ObtenerCarrito.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAsAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T07:38:22.257Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogImagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Tienda\\Logica\\LogImagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogDomicilio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Tienda\\Logica\\LogDomicilio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogDescuento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Tienda\\Logica\\LogDescuento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogCliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Tienda\\Logica\\LogCliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogCategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Tienda\\Logica\\LogCategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogCarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Tienda\\Logica\\LogCarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogPedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Tienda\\Logica\\LogPedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1088,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LogImagen.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogImagen.cs",
+              "RelativeDocumentMoniker": "Tienda\\Logica\\LogImagen.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogImagen.cs",
+              "RelativeToolTip": "Tienda\\Logica\\LogImagen.cs",
+              "ViewState": "AQIAALoAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T20:25:44.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogDomicilio.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogDomicilio.cs",
+              "RelativeDocumentMoniker": "Tienda\\Logica\\LogDomicilio.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogDomicilio.cs",
+              "RelativeToolTip": "Tienda\\Logica\\LogDomicilio.cs",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T20:25:34.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LogDescuento.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogDescuento.cs",
+              "RelativeDocumentMoniker": "Tienda\\Logica\\LogDescuento.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogDescuento.cs",
+              "RelativeToolTip": "Tienda\\Logica\\LogDescuento.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T20:18:39.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LogCliente.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogCliente.cs",
+              "RelativeDocumentMoniker": "Tienda\\Logica\\LogCliente.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogCliente.cs",
+              "RelativeToolTip": "Tienda\\Logica\\LogCliente.cs",
+              "ViewState": "AQIAAGwAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T20:18:31.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LogCategoria.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogCategoria.cs",
+              "RelativeDocumentMoniker": "Tienda\\Logica\\LogCategoria.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogCategoria.cs",
+              "RelativeToolTip": "Tienda\\Logica\\LogCategoria.cs",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T20:18:20.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LogCarrito.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogCarrito.cs",
+              "RelativeDocumentMoniker": "Tienda\\Logica\\LogCarrito.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogCarrito.cs",
+              "RelativeToolTip": "Tienda\\Logica\\LogCarrito.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAGIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T20:17:58.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LogPedido.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogPedido.cs",
+              "RelativeDocumentMoniker": "Tienda\\Logica\\LogPedido.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\Backend\\Tienda\\Logica\\LogPedido.cs",
+              "RelativeToolTip": "Tienda\\Logica\\LogPedido.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAAABQAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T19:00:26.538Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

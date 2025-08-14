@@ -1,0 +1,13 @@
+﻿using Homer_MVC.Entidades.Entities;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+
+namespace Homer_MVC.Entidades
+{
+    public class ReqIngresarVariante
+    {
+        public Variante variante;
+    }
+}

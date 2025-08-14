@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tienda", "Tienda.csproj", "{EC25E8C6-C947-45D4-9990-33216037CBC9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APITienda", "..\APITienda\APITienda.csproj", "{1BA5547F-1FCC-4011-9890-B4FAEAA25589}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EC25E8C6-C947-45D4-9990-33216037CBC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC25E8C6-C947-45D4-9990-33216037CBC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC25E8C6-C947-45D4-9990-33216037CBC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC25E8C6-C947-45D4-9990-33216037CBC9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BA5547F-1FCC-4011-9890-B4FAEAA25589}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BA5547F-1FCC-4011-9890-B4FAEAA25589}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BA5547F-1FCC-4011-9890-B4FAEAA25589}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BA5547F-1FCC-4011-9890-B4FAEAA25589}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EFDC7097-30AB-45D8-AA7A-38B727A97CDC}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,22 @@
+﻿@model Homer_MVC.Models.PedidoModel
+
+@{
+    Layout = "~/Views/Shared/_Layout_Estore.cshtml";
+    ViewBag.Title = "Pedido";
+
+}
+
+<h2>
+    Look, if you had one shot or one opportunity
+    To seize everything you ever wanted in one moment
+    Would you capture it or just let it slip?
+</h2>
+
+<h5>El codigo de su pedido es:</h5>
+<br />
+<h3>@Model.codigo</h3>
+<br />
+<a href="@Url.Action("Home", "Index")" class="btn cart">
+    <i class=""></i>
+    <span>Volver</span>
+

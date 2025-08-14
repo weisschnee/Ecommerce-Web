@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|c:\\users\\gacor\\desktop\\plantillasdiosbendecido69\\plantillas\\peacemaker\\homer_full_version_asp_mvc_5\\homer_mvc\\controllers\\otro\\universalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|solutionrelative:homer_mvc\\controllers\\otro\\universalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|c:\\users\\gacor\\desktop\\plantillasdiosbendecido69\\plantillas\\peacemaker\\homer_full_version_asp_mvc_5\\homer_mvc\\controllers\\indexcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|solutionrelative:homer_mvc\\controllers\\indexcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|c:\\users\\gacor\\desktop\\plantillasdiosbendecido69\\plantillas\\peacemaker\\homer_full_version_asp_mvc_5\\homer_mvc\\models\\ingresar\\ingresarcarritomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|solutionrelative:homer_mvc\\models\\ingresar\\ingresarcarritomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|c:\\users\\gacor\\desktop\\plantillasdiosbendecido69\\plantillas\\peacemaker\\homer_full_version_asp_mvc_5\\homer_mvc\\views\\index\\carrito.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|solutionrelative:homer_mvc\\views\\index\\carrito.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\homer_mvc\\views\\index\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|solutionrelative:homer_mvc\\views\\index\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|c:\\users\\gacor\\desktop\\plantillasdiosbendecido69\\plantillas\\peacemaker\\homer_full_version_asp_mvc_5\\homer_mvc\\entidades\\entities\\ingresar\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|solutionrelative:homer_mvc\\entidades\\entities\\ingresar\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|c:\\users\\gacor\\desktop\\plantillasdiosbendecido69\\plantillas\\peacemaker\\homer_full_version_asp_mvc_5\\homer_mvc\\entidades\\request\\ingresar\\reqingresarpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|solutionrelative:homer_mvc\\entidades\\request\\ingresar\\reqingresarpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|c:\\users\\gacor\\desktop\\plantillasdiosbendecido69\\plantillas\\peacemaker\\homer_full_version_asp_mvc_5\\homer_mvc\\entidades\\response\\resbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|solutionrelative:homer_mvc\\entidades\\response\\resbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|c:\\users\\gacor\\desktop\\plantillasdiosbendecido69\\plantillas\\peacemaker\\homer_full_version_asp_mvc_5\\homer_mvc\\entidades\\response\\ingresar\\resingresarpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|solutionrelative:homer_mvc\\entidades\\response\\ingresar\\resingresarpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|c:\\users\\gacor\\desktop\\plantillasdiosbendecido69\\plantillas\\peacemaker\\homer_full_version_asp_mvc_5\\homer_mvc\\views\\usuario\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|solutionrelative:homer_mvc\\views\\usuario\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|c:\\users\\gacor\\desktop\\plantillasdiosbendecido69\\plantillas\\peacemaker\\homer_full_version_asp_mvc_5\\homer_mvc\\models\\obtener\\pedidomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE779B94-079D-4691-ABD9-3C3BF7735029}|Homer_MVC\\Homer_MVC.csproj|solutionrelative:homer_mvc\\models\\obtener\\pedidomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 30,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResBase.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Entidades\\Response\\ResBase.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Entidades\\Response\\ResBase.cs",
+              "ToolTip": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Entidades\\Response\\ResBase.cs",
+              "RelativeToolTip": "Homer_MVC\\Entidades\\Response\\ResBase.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T20:48:25.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Carrito.cshtml",
+              "DocumentMoniker": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Views\\Index\\Carrito.cshtml",
+              "RelativeDocumentMoniker": "Homer_MVC\\Views\\Index\\Carrito.cshtml",
+              "ToolTip": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Views\\Index\\Carrito.cshtml",
+              "RelativeToolTip": "Homer_MVC\\Views\\Index\\Carrito.cshtml",
+              "ViewState": "AQIAAGQAAAAAAAAAAAAgwMAAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-22T20:32:27.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UniversalController.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Controllers\\otro\\UniversalController.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Controllers\\otro\\UniversalController.cs",
+              "ToolTip": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Controllers\\otro\\UniversalController.cs",
+              "RelativeToolTip": "Homer_MVC\\Controllers\\otro\\UniversalController.cs",
+              "ViewState": "AQIAAHUBAAAAAAAAAIA5wM0BAABfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T18:04:16.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IndexController.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Controllers\\IndexController.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Controllers\\IndexController.cs",
+              "ToolTip": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Controllers\\IndexController.cs",
+              "RelativeToolTip": "Homer_MVC\\Controllers\\IndexController.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAYwEgAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T15:52:53.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IngresarCarritoModel.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Models\\Ingresar\\IngresarCarritoModel.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Models\\Ingresar\\IngresarCarritoModel.cs",
+              "ToolTip": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Models\\Ingresar\\IngresarCarritoModel.cs",
+              "RelativeToolTip": "Homer_MVC\\Models\\Ingresar\\IngresarCarritoModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T20:04:16.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Views\\Usuario\\Login.cshtml",
+              "RelativeDocumentMoniker": "Homer_MVC\\Views\\Usuario\\Login.cshtml",
+              "ToolTip": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Views\\Usuario\\Login.cshtml",
+              "RelativeToolTip": "Homer_MVC\\Views\\Usuario\\Login.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-22T19:31:49.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PedidoModel.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Models\\Obtener\\PedidoModel.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Models\\Obtener\\PedidoModel.cs",
+              "ToolTip": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Models\\Obtener\\PedidoModel.cs",
+              "RelativeToolTip": "Homer_MVC\\Models\\Obtener\\PedidoModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAcAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T19:28:13.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResIngresarPedido.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Entidades\\Response\\Ingresar\\ResIngresarPedido.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Entidades\\Response\\Ingresar\\ResIngresarPedido.cs",
+              "ToolTip": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Entidades\\Response\\Ingresar\\ResIngresarPedido.cs",
+              "RelativeToolTip": "Homer_MVC\\Entidades\\Response\\Ingresar\\ResIngresarPedido.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T19:10:31.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReqIngresarPedido.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Entidades\\Request\\Ingresar\\ReqIngresarPedido.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Entidades\\Request\\Ingresar\\ReqIngresarPedido.cs",
+              "ToolTip": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Entidades\\Request\\Ingresar\\ReqIngresarPedido.cs",
+              "RelativeToolTip": "Homer_MVC\\Entidades\\Request\\Ingresar\\ReqIngresarPedido.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T19:10:06.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Entidades\\Entities\\Ingresar\\Pedido.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Entidades\\Entities\\Ingresar\\Pedido.cs",
+              "ToolTip": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Entidades\\Entities\\Ingresar\\Pedido.cs",
+              "RelativeToolTip": "Homer_MVC\\Entidades\\Entities\\Ingresar\\Pedido.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-22T19:08:58.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Views\\Index\\Home.cshtml",
+              "RelativeDocumentMoniker": "Homer_MVC\\Views\\Index\\Home.cshtml",
+              "ToolTip": "C:\\Users\\gacor\\Desktop\\plantillasDiosBendecido69\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Views\\Index\\Home.cshtml",
+              "RelativeToolTip": "Homer_MVC\\Views\\Index\\Home.cshtml",
+              "ViewState": "AQIAAPsAAAAAAAAAAAAUwA0BAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-08-22T12:02:16.015Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

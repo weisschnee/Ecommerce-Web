@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Models\\UserSesionModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homer_MVC\\Models\\UserSesionModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Controllers\\otro\\UniversalController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homer_MVC\\Controllers\\otro\\UniversalController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Controllers\\UsuarioController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homer_MVC\\Controllers\\UsuarioController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Views\\Usuario\\Login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homer_MVC\\Views\\Usuario\\Login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Models\\Ingresar\\IngresarUsuarioModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homer_MVC\\Models\\Ingresar\\IngresarUsuarioModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Entidades\\Entities\\Ingresar\\Sesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homer_MVC\\Entidades\\Entities\\Ingresar\\Sesion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1088,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UniversalController.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Controllers\\otro\\UniversalController.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Controllers\\otro\\UniversalController.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Controllers\\otro\\UniversalController.cs",
+              "RelativeToolTip": "Homer_MVC\\Controllers\\otro\\UniversalController.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAAOEAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T09:30:11.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "Homer_MVC\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAIEAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T09:23:45.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Views\\Usuario\\Login.cshtml",
+              "RelativeDocumentMoniker": "Homer_MVC\\Views\\Usuario\\Login.cshtml",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Views\\Usuario\\Login.cshtml",
+              "RelativeToolTip": "Homer_MVC\\Views\\Usuario\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-07T09:22:46.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IngresarUsuarioModel.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Models\\Ingresar\\IngresarUsuarioModel.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Models\\Ingresar\\IngresarUsuarioModel.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Models\\Ingresar\\IngresarUsuarioModel.cs",
+              "RelativeToolTip": "Homer_MVC\\Models\\Ingresar\\IngresarUsuarioModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T09:22:11.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Sesion.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Entidades\\Entities\\Ingresar\\Sesion.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Entidades\\Entities\\Ingresar\\Sesion.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Entidades\\Entities\\Ingresar\\Sesion.cs",
+              "RelativeToolTip": "Homer_MVC\\Entidades\\Entities\\Ingresar\\Sesion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T09:20:37.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserSesionModel.cs",
+              "DocumentMoniker": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Models\\UserSesionModel.cs",
+              "RelativeDocumentMoniker": "Homer_MVC\\Models\\UserSesionModel.cs",
+              "ToolTip": "C:\\Users\\gacor\\OneDrive\\Documentos Gabo\\Progra 4\\plantillasDivinidad\\plantillasDivinidad\\plantillas\\peacemaker\\Homer_Full_Version_ASP_MVC_5\\Homer_MVC\\Models\\UserSesionModel.cs",
+              "RelativeToolTip": "Homer_MVC\\Models\\UserSesionModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T09:18:33.16Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

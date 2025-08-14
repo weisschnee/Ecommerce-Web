@@ -1,0 +1,54 @@
+﻿@model Homer_MVC.Models.ProductoModel.Obtener
+@{
+    Layout = "~/Views/Shared/_Layout_Blank.cshtml";
+    ViewBag.Title = "Obtener Producto";
+}
+
+<div class="product-container">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="text-center m-b-md">
+                <h3>Detalles del Producto</h3>
+                <small>Información del producto seleccionado.</small>
+            </div>
+            <div class="hpanel">
+                <div class="panel-body">
+                    @using (Html.BeginForm("ObtenerProducto", "Producto", FormMethod.Get))
+                    {
+                        @Html.AntiForgeryToken()
+
+                        @Html.ValidationSummary(true, "", new { @class = "alert alert-danger" })
+
+                        <div class="row">
+                            <div class="form-group col-lg-6">
+                                @Html.LabelFor(m => m.IdProducto, "ID del Producto")
+                                @Html.TextBoxFor(m => m.IdProducto, new { @class = "form-control" })
+                                @Html.ValidationMessageFor(m => m.IdProducto, "", new { @class = "text-danger" })
+                            </div>
+                            <div class="form-group col-lg-6">
+                                <button type="submit" class="btn btn-success">Buscar Producto</button>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+    @if (Model != null && Model.Nombre != null)
+    {
+        <div class="row">
+            <div class="col-md-12">
+                <h4>Información del Producto:</h4>
+                <ul>
+                    <li>Nombre: @Model.Nombre</li>
+                    <li>Descripción: @Model.Descripcion</li>
+                    <li>Stock: @Model.Stock</li>
+                    <li>Precio: @Model.Precio</li>
+                    <li>Proveedor: @Model.ProveedorNombre</li>
+                    <li>Categoría: @Model.CategoriaNombre</li>
+                    <li>Descuento: @Model.Descuento %</li>
+                </ul>
+            </div>
+        </div>
+    }
+</div>

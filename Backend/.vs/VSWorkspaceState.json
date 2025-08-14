@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Tienda",
+    "\\Tienda\\Logica",
+    "\\Tienda\\Modelos",
+    "\\Tienda\\Modelos\\Entidades",
+    "\\Tienda\\Modelos\\Entidades\\Ingresar",
+    "\\Tienda\\Modelos\\Request",
+    "\\Tienda\\Modelos\\Response",
+    "\\Tienda\\Modelos\\Response\\Obtener",
+    "\\Tienda\\Modelos\\Response\\Otros"
+  ],
+  "SelectedNode": "\\Tienda\\Logica\\LogImagen.cs",
+  "PreviewInSolutionExplorer": false
+}
